@@ -1,6 +1,9 @@
 {
-  "_aide": "Coordonnées affichées dans la section « Me contacter » et dans le menu mobile. phone : numéro international sans espaces (lien tel:) ; phoneDisplay : numéro tel qu'affiché.",
+  "_aide": "Coordonnées affichées dans la section « Me contacter » et dans le menu mobile. Numéros : version internationale sans espaces (liens tel: et wa.me) ; …Display : numéro tel qu'affiché. instagram : nom d'utilisateur sans @.",
   "email": "gracekiwa20@gmail.com",
-  "phone": "+243828384890",
-  "phoneDisplay": "+243 828 384 890"
+  "phone": "+243980246055",
+  "phoneDisplay": "+243 980 246 055",
+  "whatsapp": "+243828384890",
+  "whatsappDisplay": "+243 828 384 890",
+  "instagram": "gk_kiwa"
 }

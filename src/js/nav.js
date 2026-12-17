@@ -8,7 +8,7 @@
  * À appeler après la création de l'épinglage de l'accueil (ordre des ScrollTrigger).
  */
 import { ScrollTrigger, getLenis } from './smooth.js';
-import { ICONS, CONTACTS } from './contact.js';
+import { ICONS, CONTACTS, linkAttrs } from './contact.js';
 import { t } from './i18n.js';
 
 const SECTIONS = ['a-propos', 'galerie', 'temoignages', 'contact'];
@@ -23,9 +23,9 @@ export function initNav() {
   /* Panneau : mêmes liens que le menu, puis les icônes de contact */
   panel.querySelector('.menu-links').innerHTML = [...nav.querySelectorAll('.nav-btn')]
     .map((a, i) => `<li style="--n:${i}">${a.outerHTML}</li>`).join('');
-  // e-mail et téléphone (mêmes données que la section « Me contacter »)
+  // e-mail, téléphone, WhatsApp, Instagram (mêmes données que la section « Me contacter »)
   panel.querySelector('.menu-social').innerHTML = CONTACTS.map((c) =>
-    `<li><a class="menu-icon" href="${c.href}" aria-label="${c.action} ${c.value}">${ICONS[c.key]}</a></li>`).join('');
+    `<li><a class="menu-icon" href="${c.href}"${linkAttrs(c)} aria-label="${c.action} ${c.value}">${ICONS[c.key]}</a></li>`).join('');
 
   const links = [...document.querySelectorAll('[data-spy]')];
 

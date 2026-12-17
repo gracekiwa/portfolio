@@ -20,7 +20,9 @@
         "mariage11",
         "mariage13",
         "mariage6",
-        "mariage1"
+        "mariage1",
+        "mariagea",
+        "mariageb"
       ],
       "couverture": "mariage11",
       "pointFocalCouverture": "50% 45%",
@@ -54,6 +56,16 @@
           "alt": "Le marié glisse l'alliance au doigt de la mariée",
           "pointFocal": "55% 45%",
           "altEn": "The groom slips the wedding ring onto the bride's finger"
+        },
+        "mariagea": {
+          "alt": "Cérémonie de mariage en plein air : un homme en costume bleu marine et cravate rouge avance aux côtés d'une femme en robe bleu roi et bibi rouge",
+          "pointFocal": "50% 30%",
+          "altEn": "Outdoor wedding ceremony: a man in a navy suit and red tie walks beside a woman in a royal blue gown and red fascinator"
+        },
+        "mariageb": {
+          "alt": "Les mariés devant un mur de briques orné de tableaux, elle en robe blanche brodée et diadème, son bouquet à la main, lui en costume blanc",
+          "pointFocal": "50% 35%",
+          "altEn": "The newlyweds in front of a brick wall hung with paintings, she in an embroidered white gown and tiara holding her bouquet, he in a white suit"
         }
       },
       "photos": [
@@ -140,6 +152,34 @@
           "alt": "Le marié glisse l'alliance au doigt de la mariée",
           "pointFocal": "55% 45%",
           "altEn": "The groom slips the wedding ring onto the bride's finger"
+        },
+        {
+          "cle": "mariagea",
+          "fichier": "MariageA.jpeg",
+          "src": "albums/mariage/mariagea-1200.webp",
+          "srcset": "albums/mariage/mariagea-480.webp 480w, albums/mariage/mariagea-1200.webp 1200w, albums/mariage/mariagea-2400.webp 2400w",
+          "width": 1200,
+          "height": 801,
+          "orientation": "paysage",
+          "apercu": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JbACsH8ACFpEZcaLljoVdGungAP2Z4o6xzCE6CB4AsO7go0Eqi/9IBC2efv4Kh6/rVX2bPjRIQREkYBupcTuOipRVYy/HK/fi4nTXVD2YcOc5NJNgKsurg3beZE9wrASXg1o1BsWzbLCqHulXhCp7647m/1p3CU14qNgASzpre65s0AA=",
+          "couleur": "#605b55",
+          "alt": "Cérémonie de mariage en plein air : un homme en costume bleu marine et cravate rouge avance aux côtés d'une femme en robe bleu roi et bibi rouge",
+          "pointFocal": "50% 30%",
+          "altEn": "Outdoor wedding ceremony: a man in a navy suit and red tie walks beside a woman in a royal blue gown and red fascinator"
+        },
+        {
+          "cle": "mariageb",
+          "fichier": "MariageB.jpeg",
+          "src": "albums/mariage/mariageb-1200.webp",
+          "srcset": "albums/mariage/mariageb-480.webp 480w, albums/mariage/mariageb-1200.webp 1200w, albums/mariage/mariageb-2400.webp 2400w",
+          "width": 1200,
+          "height": 795,
+          "orientation": "paysage",
+          "apercu": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYgC7ACIjnkhmF5PHvMAA/tHxILAtEHpgY7MCRmEfRN8m7vBnJTKuHtWaGomQMPBAJsEKJ8IumMAizCjAj7BFdK/B1d0xXoORdbZD/gmriReK5YYcUr82ELKk6T7G9fdn/OgjQU6rKXMAAAA=",
+          "couleur": "#8b8281",
+          "alt": "Les mariés devant un mur de briques orné de tableaux, elle en robe blanche brodée et diadème, son bouquet à la main, lui en costume blanc",
+          "pointFocal": "50% 35%",
+          "altEn": "The newlyweds in front of a brick wall hung with paintings, she in an embroidered white gown and tiara holding her bouquet, he in a white suit"
         }
       ]
     },
@@ -295,7 +335,8 @@
       ],
       "dossier": "autres",
       "selection": [
-        "img_5760"
+        "img_5760",
+        "shooting"
       ],
       "couverture": "img_5760",
       "pointFocalCouverture": "50% 40%",
@@ -308,6 +349,11 @@
           "legende": "Carmelia — séance shooting en studio",
           "altEn": "Studio portrait of a woman, her face framed by a ring light she holds with both hands",
           "legendeEn": "Carmelia — studio photo shoot"
+        },
+        "shooting": {
+          "alt": "Portrait en studio de deux femmes aux yeux clos, la tête de l'une posée sur l'épaule de l'autre, sur fond brun",
+          "pointFocal": "50% 40%",
+          "altEn": "Studio portrait of two women with eyes closed, one resting her head on the other's shoulder, against a brown backdrop"
         }
       },
       "photos": [
@@ -326,6 +372,20 @@
           "altEn": "Studio portrait of a woman, her face framed by a ring light she holds with both hands",
           "legende": "Carmelia — séance shooting en studio",
           "legendeEn": "Carmelia — studio photo shoot"
+        },
+        {
+          "cle": "shooting",
+          "fichier": "shooting.jpeg",
+          "src": "albums/shooting/shooting-1200.webp",
+          "srcset": "albums/shooting/shooting-480.webp 480w, albums/shooting/shooting-1200.webp 1200w, albums/shooting/shooting-1783.webp 1783w",
+          "width": 1200,
+          "height": 1211,
+          "orientation": "carre",
+          "apercu": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBQCdASoUABQAPu1wsFKppiSiqAgBMB2JYwC7ABGZxxQjf7woA+f7GVU6FIsS9xElgAD+5FLbtWUgvjVss3o+lkA8m4ZzDH3ND9LBe8JdFDNWKygtK703lopReyfNkzONp7UFbonjTzjEiCRCPJAcEQcSCiKZoGNYbL7ZIas5/Gj+IDQ4wFQKjUyl7mUAAAA=",
+          "couleur": "#603f36",
+          "alt": "Portrait en studio de deux femmes aux yeux clos, la tête de l'une posée sur l'épaule de l'autre, sur fond brun",
+          "pointFocal": "50% 40%",
+          "altEn": "Studio portrait of two women with eyes closed, one resting her head on the other's shoulder, against a brown backdrop"
         }
       ]
     }

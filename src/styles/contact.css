@@ -1,14 +1,14 @@
 /* ───────── Section « Me contacter » ───────── */
 .section-intro { margin: 12px 0 0; max-width: 60ch; color: #b9bdb9; font-size: var(--fs-body); }
 
-/* Deux cartes de 360 px au plus, côte à côte (ordinateur, tablette), empilées (téléphone) */
+/* Cartes de 360 px au plus, deux par ligne (ordinateur, tablette), empilées (téléphone) */
 .contact-list {
   display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: center;
   gap: clamp(16px, 2.4vw, 28px); margin: 0; padding: 0; list-style: none;
 }
 .contact-card {
   position: relative;
-  display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: 'icon label copy' 'icon value value';
+  display: grid; grid-template-columns: auto 1fr; grid-template-areas: 'icon label' 'icon value';
   align-items: center; column-gap: 16px; row-gap: 2px;
   padding: 22px 20px;
   border: 1px solid var(--line); border-radius: 18px; background: var(--card);
@@ -22,25 +22,14 @@
 }
 .contact-icon svg { width: 22px; height: 22px; }
 .contact-label { grid-area: label; color: var(--mute); font-size: var(--fs-small); font-weight: 500; }
-/* la valeur passe au-dessus du lien : sélectionnable (un clic la sélectionne entière) */
 .contact-value {
-  grid-area: value; position: relative; z-index: 2; justify-self: start;
+  grid-area: value; justify-self: start;
   font-size: var(--fs-sub); font-weight: 700; letter-spacing: -0.01em;
-  white-space: nowrap; user-select: all; cursor: text;
+  white-space: nowrap;
 }
 /* toute la carte est cliquable : le lien la recouvre */
 .contact-link { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
 .contact-link:focus-visible { outline: 2px solid var(--em); outline-offset: 3px; }
-.contact-copy {
-  grid-area: copy; position: relative; z-index: 2;
-  min-height: 36px; padding: 6px 12px;
-  border: 1px solid rgba(242, 240, 234, 0.2); border-radius: 10px;
-  background: transparent; color: var(--ink);
-  font: 600 13px/1 var(--font); cursor: pointer;
-  transition: border-color 0.25s, background-color 0.25s, color 0.25s;
-}
-.contact-copy:hover, .contact-copy:focus-visible { border-color: var(--em); }
-.contact-copy.is-done { background: var(--em); border-color: var(--em); color: var(--bg); }
 
 @media (max-width: 599px) {
   .contact-list { grid-template-columns: minmax(0, 420px); }

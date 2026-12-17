@@ -174,10 +174,13 @@ Ne publier un témoignage qu'avec l'accord du client.
 | Clé | Valeur actuelle | Rôle |
 |---|---|---|
 | `email` | `gracekiwa20@gmail.com` | carte E-mail (lien `mailto:`) |
-| `phone` | `+243828384890` | lien `tel:` (sans espaces) |
-| `phoneDisplay` | `+243 828 384 890` | numéro affiché |
+| `phone` | `+243980246055` | carte Téléphone (lien `tel:`, sans espaces) |
+| `phoneDisplay` | `+243 980 246 055` | numéro de téléphone affiché |
+| `whatsapp` | `+243828384890` | carte WhatsApp (lien `https://wa.me/…`, ouvre une conversation) |
+| `whatsappDisplay` | `+243 828 384 890` | numéro WhatsApp affiché |
+| `instagram` | `gk_kiwa` | carte Instagram (sans `@`) |
 
-La section « Me contacter » affiche deux cartes (e-mail, téléphone) : toute la carte ouvre l'application, et un bouton « Copier » met la valeur dans le presse-papiers. Les mêmes coordonnées apparaissent en bas du menu mobile. Penser à mettre à jour `email` et `telephone` dans les données structurées (JSON-LD) de `index.html` si elles changent.
+La section « Me contacter » affiche quatre cartes (e-mail, téléphone, WhatsApp, Instagram) : toute la carte ouvre l'application (WhatsApp et Instagram dans un nouvel onglet). Les mêmes coordonnées apparaissent en bas du menu mobile. Penser à mettre à jour `email`, `telephone` et `sameAs` dans les données structurées (JSON-LD) de `index.html` si elles changent.
 
 ## Séquence de l'appareil photo (détourée)
 
