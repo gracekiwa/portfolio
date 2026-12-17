@@ -162,7 +162,7 @@ Ne publier un témoignage qu'avec l'accord du client.
 
 ## Français / anglais
 
-- La langue est choisie par le sélecteur **FR / EN** de l'en-tête et se lit dans l'adresse : `?lang=en` pour l'anglais (ex. `…/GraceKiwa_Portfolio/?lang=en`), rien pour le français. Chaque version a donc son propre lien, déclaré aux moteurs de recherche (`hreflang`, `sitemap.xml`). Rien n'est enregistré dans le navigateur.
+- La langue est choisie par le sélecteur **FR / EN** de l'en-tête et se lit dans l'adresse : `?lang=en` pour l'anglais (ex. `…/portfolio/?lang=en`), rien pour le français. Chaque version a donc son propre lien, déclaré aux moteurs de recherche (`hreflang`, `sitemap.xml`). Rien n'est enregistré dans le navigateur.
 - **Textes des pages** : le HTML est la version française ; les éléments traduits portent `data-i18n="clé"` (contenu) ou `data-i18n-attr="attribut:clé"` (aria-label, placeholder, méta). Les textes anglais, et ceux produits par le JavaScript dans les deux langues, sont dans `src/data/i18n.json`.
 - **Données** : champs anglais à côté des champs français — `titreEn`, `evenementsEn`, `noteUniqueEn`, et `altEn` / `legendeEn` dans `details` (`src/data/albums.json`, recopiés par `npm run optimize-images`) ; `evenementEn`, `citationEn` (`src/data/testimonials.json`) ; `altEn` (`src/data/hero.json`). Un champ anglais absent affiche le texte français.
 - **Témoignages** : la bulle garde le message original (en français) ; en anglais, la citation est traduite et signalée « Translated from French ».

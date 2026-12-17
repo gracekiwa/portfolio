@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://beni1707.github.io/GraceKiwa_Portfolio/</loc><changefreq>monthly</changefreq><priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://beni1707.github.io/GraceKiwa_Portfolio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beni1707.github.io/GraceKiwa_Portfolio/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beni1707.github.io/GraceKiwa_Portfolio/"/>
+    <loc>https://gracekiwa.github.io/portfolio/</loc><changefreq>monthly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gracekiwa.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gracekiwa.github.io/portfolio/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gracekiwa.github.io/portfolio/"/>
   </url>
   <url>
-    <loc>https://beni1707.github.io/GraceKiwa_Portfolio/?lang=en</loc><changefreq>monthly</changefreq><priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://beni1707.github.io/GraceKiwa_Portfolio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beni1707.github.io/GraceKiwa_Portfolio/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beni1707.github.io/GraceKiwa_Portfolio/"/>
+    <loc>https://gracekiwa.github.io/portfolio/?lang=en</loc><changefreq>monthly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gracekiwa.github.io/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gracekiwa.github.io/portfolio/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gracekiwa.github.io/portfolio/"/>
   </url>
   <url>
-    <loc>https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html</loc><changefreq>yearly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html"/>
+    <loc>https://gracekiwa.github.io/portfolio/reserver.html</loc><changefreq>yearly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gracekiwa.github.io/portfolio/reserver.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gracekiwa.github.io/portfolio/reserver.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gracekiwa.github.io/portfolio/reserver.html"/>
   </url>
   <url>
-    <loc>https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html?lang=en</loc><changefreq>yearly</changefreq><priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://beni1707.github.io/GraceKiwa_Portfolio/reserver.html"/>
+    <loc>https://gracekiwa.github.io/portfolio/reserver.html?lang=en</loc><changefreq>yearly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gracekiwa.github.io/portfolio/reserver.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gracekiwa.github.io/portfolio/reserver.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gracekiwa.github.io/portfolio/reserver.html"/>
   </url>
 </urlset>
