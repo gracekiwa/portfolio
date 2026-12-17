@@ -22,7 +22,8 @@
         "mariage6",
         "mariage1",
         "mariagea",
-        "mariageb"
+        "mariageb",
+        "mariage7"
       ],
       "couverture": "mariage11",
       "pointFocalCouverture": "50% 45%",
@@ -66,6 +67,11 @@
           "alt": "Les mariés devant un mur de briques orné de tableaux, elle en robe blanche brodée et diadème, son bouquet à la main, lui en costume blanc",
           "pointFocal": "50% 35%",
           "altEn": "The newlyweds in front of a brick wall hung with paintings, she in an embroidered white gown and tiara holding her bouquet, he in a white suit"
+        },
+        "mariage7": {
+          "alt": "La mariée sourit au milieu d'une allée bordée d'arbres, en robe blanche scintillante, voile et diadème, un bouquet de roses à la main",
+          "pointFocal": "50% 35%",
+          "altEn": "The bride smiles in the middle of a tree-lined avenue, in a sparkling white gown, veil and tiara, holding a bouquet of roses"
         }
       },
       "photos": [
@@ -180,6 +186,20 @@
           "alt": "Les mariés devant un mur de briques orné de tableaux, elle en robe blanche brodée et diadème, son bouquet à la main, lui en costume blanc",
           "pointFocal": "50% 35%",
           "altEn": "The newlyweds in front of a brick wall hung with paintings, she in an embroidered white gown and tiara holding her bouquet, he in a white suit"
+        },
+        {
+          "cle": "mariage7",
+          "fichier": "Mariage7.jpeg",
+          "src": "albums/mariage/mariage7-1200.webp",
+          "srcset": "albums/mariage/mariage7-480.webp 480w, albums/mariage/mariage7-1200.webp 1200w, albums/mariage/mariage7-2400.webp 2400w",
+          "width": 1200,
+          "height": 797,
+          "orientation": "paysage",
+          "apercu": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZQAATBcBY2yuO9hQj/AA/vQy1moHLzjsLkv6399mGzAJCiedmazfCAuAaRC227gGpN7WXbXSSNEWbFasCeC1F63kmmnJCLSoBEgAAAA=",
+          "couleur": "#555850",
+          "alt": "La mariée sourit au milieu d'une allée bordée d'arbres, en robe blanche scintillante, voile et diadème, un bouquet de roses à la main",
+          "pointFocal": "50% 35%",
+          "altEn": "The bride smiles in the middle of a tree-lined avenue, in a sparkling white gown, veil and tiara, holding a bouquet of roses"
         }
       ]
     },
